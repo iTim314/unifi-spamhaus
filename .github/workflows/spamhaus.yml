@@ -2,7 +2,7 @@ name: Update Spamhaus lists
 
 on:
   schedule:
-    - cron: "0 22 * * *"   # once a day, 22:00 UTC
+    - cron: "0 6 * * *"   # once a day, 6:00 UTC
   workflow_dispatch:
 
 permissions:
